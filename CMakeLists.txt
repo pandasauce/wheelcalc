@@ -16,7 +16,10 @@ find_package(Qt5 COMPONENTS
 add_executable(wheelcalc main.cpp
         src/Gui/CalculatorWindow.ui
         src/Gui/CalculatorWindow.cpp
-        src/Gui/CalculatorWindow.h)
+        src/Gui/CalculatorWindow.h
+        src/Calculator.cpp
+        src/Calculator.h)
+set_target_properties(wheelcalc PROPERTIES WIN32_EXECUTABLE ON)
 target_link_libraries(wheelcalc
         Qt5::Core
         Qt5::Gui

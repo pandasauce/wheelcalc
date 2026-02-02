@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>913</width>
-    <height>387</height>
+    <width>509</width>
+    <height>315</height>
    </rect>
   </property>
   <property name="sizePolicy">
@@ -16,8 +16,20 @@
     <verstretch>0</verstretch>
    </sizepolicy>
   </property>
+  <property name="minimumSize">
+   <size>
+    <width>509</width>
+    <height>315</height>
+   </size>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>509</width>
+    <height>315</height>
+   </size>
+  </property>
   <property name="windowTitle">
-   <string>Wheel Size Calculator</string>
+   <string>Wheel Size Calculator v1.2 by pandisee</string>
   </property>
   <widget class="QWidget" name="centralwidget">
    <layout class="QGridLayout" name="gridLayout">
@@ -65,7 +77,7 @@
     <item row="1" column="4">
      <widget class="QLineEdit" name="leTyreRim"/>
     </item>
-    <item row="2" column="0">
+    <item row="4" column="0">
      <widget class="QLabel" name="label_10">
       <property name="toolTip">
        <string extracomment="tyres.ini: WIDTH"/>
@@ -75,22 +87,8 @@
       </property>
      </widget>
     </item>
-    <item row="3" column="0">
+    <item row="5" column="0">
      <widget class="QLineEdit" name="leTyreWidthM"/>
-    </item>
-    <item row="4" column="0" colspan="5">
-     <widget class="QPushButton" name="btnDown">
-      <property name="text">
-       <string>Magic down</string>
-      </property>
-     </widget>
-    </item>
-    <item row="5" column="0" colspan="5">
-     <widget class="QPushButton" name="btnUp">
-      <property name="text">
-       <string>Magic up</string>
-      </property>
-     </widget>
     </item>
     <item row="6" column="0">
      <widget class="QLabel" name="label_6">
@@ -182,19 +180,29 @@
       </property>
      </widget>
     </item>
+    <item row="2" column="0" colspan="5">
+     <widget class="QPushButton" name="btnDown">
+      <property name="text">
+       <string>Magic down</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="0" colspan="5">
+     <widget class="QPushButton" name="btnUp">
+      <property name="text">
+       <string>Magic up</string>
+      </property>
+     </widget>
+    </item>
+    <item row="5" column="2">
+     <widget class="QCheckBox" name="cbArchMode">
+      <property name="text">
+       <string>Arch mode</string>
+      </property>
+     </widget>
+    </item>
    </layout>
   </widget>
-  <widget class="QMenuBar" name="menubar">
-   <property name="geometry">
-    <rect>
-     <x>0</x>
-     <y>0</y>
-     <width>913</width>
-     <height>30</height>
-    </rect>
-   </property>
-  </widget>
-  <widget class="QStatusBar" name="statusbar"/>
  </widget>
  <tabstops>
   <tabstop>leTyreWidth</tabstop>
