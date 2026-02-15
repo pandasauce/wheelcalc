@@ -34,7 +34,12 @@ namespace WheelCalculator::Gui {
 
         top_parameters_t top;
         if (arch_mode) {
-            top = Calculator::calculate_up_arch(bottom);
+            try {
+                top = Calculator::calculate_up_arch(bottom);
+            } catch (rim_error &err) {
+                QMessageBox::critical(this, "Error", "Could not determine the rim size, probably not one from Arch");
+                return;
+            }
         } else {
             top = Calculator::calculate_up(bottom);
         }

@@ -3,6 +3,7 @@
 
 #define SHITVAL -1.0
 #include <map>
+#include <stdexcept>
 
 namespace WheelCalculator {
 
@@ -19,6 +20,11 @@ namespace WheelCalculator {
         {22.0, 0.2993},
         {23.0, 0.3120},
         {24.0, 0.3247}
+    };
+
+    class rim_error final : public std::runtime_error {
+    public:
+      explicit rim_error(const std::string& what = "") : std::runtime_error(what) {}
     };
 
     struct phys_parameters_t {

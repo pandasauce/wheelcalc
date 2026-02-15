@@ -19,7 +19,7 @@ namespace WheelCalculator {
             }
         }
         if (top_parameters.rim_diameter_inches == SHITVAL) {
-            throw std::runtime_error{"No Arch rim corresponds to this RIM_RADIUS"};
+            throw rim_error{"No Arch rim corresponds to this RIM_RADIUS"};
         }
         double arch_height = bottom_parameters.overall_diameter_m;
         top_parameters.tyre_profile = (((arch_height - (top_parameters.rim_diameter_inches * 0.0254)) / 2) / (top_parameters.tyre_tread_width_mm * 0.001)) / 0.01;
